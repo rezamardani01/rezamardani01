@@ -1,4 +1,4 @@
-<img src="./assets/profile-orbits.svg" width="100%" alt="Reza Mardani · Backend Developer">
+<img src="./assets/reza-backend.svg" width="100%" alt="Reza Mardani · Backend Developer">
 
 I build backend services, chatbots and developer tools in Python. I wrote [Baleropy](https://github.com/rezamardani01/Baleropy) to make it easier to build bots for Bale, then used it to turn a group chat into a multiplayer fantasy game called [Eternal Realm](https://github.com/rezamardani01/Eternal-Realm-Game).
 
