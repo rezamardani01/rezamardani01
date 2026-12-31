@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 184" role="img" aria-labelledby="title">
-  <title id="title">Reza Mardani · Backend developer · Python &amp; Django</title>
+  <title id="title">Reza Mardani · Backend Developer</title>
   <defs>
     <linearGradient id="ink" x2="1" y2=".3">
       <stop stop-color="#101829"/><stop offset="1" stop-color="#123541"/>
@@ -35,7 +35,7 @@
     <circle cx="740" cy="92" r="10" fill="#ffcc91"/>
     <g font-family="DejaVu Sans, Arial, sans-serif">
       <text x="42" y="90" font-size="54" font-weight="700" letter-spacing="-2" fill="#f3f8ff">Reza Mardani</text>
-      <text x="45" y="133" font-size="24" fill="#85e5d7">Backend developer · Python &amp; Django</text>
+      <text x="45" y="133" font-size="24" fill="#85e5d7">Backend Developer</text>
     </g>
   </g>
 </svg>

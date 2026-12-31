@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96">
+  <title>Eternal Realm</title>
+  <rect width="96" height="96" rx="23" fill="#302154"/>
+  <g fill="none" stroke="#c3a3ff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M20 33L36 46L48 21L60 46L76 33L69 65H27ZM31 75H65"/><path fill="#ffe2a0" stroke="none" d="M48 40L55 50L48 60L41 50Z"/>
+  </g>
+</svg>

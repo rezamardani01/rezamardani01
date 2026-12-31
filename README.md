@@ -1,4 +1,4 @@
-<img src="./assets/profile-orbits.svg" width="100%" alt="Reza Mardani · Backend developer working with Python and Django">
+<img src="./assets/profile-orbits.svg" width="100%" alt="Reza Mardani · Backend Developer">
 
 I build backend services, chatbots and developer tools in Python. I wrote [Baleropy](https://github.com/rezamardani01/Baleropy) to make it easier to build bots for Bale, then used it to turn a group chat into a multiplayer fantasy game called [Eternal Realm](https://github.com/rezamardani01/Eternal-Realm-Game).
 
@@ -7,9 +7,9 @@ I build backend services, chatbots and developer tools in Python. I wrote [Baler
   <a href="https://t.me/DevSector"><img width="116" src="./assets/social-telegram.svg" alt="DevSector on Telegram"></a>
 </p>
 
-## Featured project
+## Selected projects
 
-<a href="https://github.com/rezamardani01/Filmex"><img align="right" width="96" src="./assets/filmex.png" alt="Filmex"></a>
+<a href="https://github.com/rezamardani01/Filmex"><img align="right" width="84" src="./assets/filmex.png" alt="Filmex"></a>
 
 ### [Filmex](https://github.com/rezamardani01/Filmex) · Movies and series in Persian
 
@@ -17,17 +17,43 @@ Filmex is an open-source app for Persian speakers. Find a film by genre, country
 
 [Releases](https://github.com/rezamardani01/Filmex/releases) · [راهنمای فارسی](https://github.com/rezamardani01/Filmex/blob/main/README.fa.md)
 
-## More projects
+<br clear="all">
 
-<p align="center">
-  <a href="https://github.com/rezamardani01/Baleropy"><picture><source media="(max-width: 639px), (min-width: 768px) and (max-width: 929px)" width="560" srcset="./assets/bale-print.svg"><img width="49.4%" src="./assets/bale-print.svg" alt="Baleropy — an async Python framework for the Bale Bot API"></picture></a>
-  <a href="https://github.com/rezamardani01/Eternal-Realm-Game"><picture><source media="(max-width: 639px), (min-width: 768px) and (max-width: 929px)" width="560" srcset="./assets/realm-print.svg"><img width="49.4%" src="./assets/realm-print.svg" alt="Eternal Realm — a Persian multiplayer RPG for Bale group chats"></picture></a>
-  <br>
-  <a href="https://github.com/rezamardani01/codetree"><picture><source media="(max-width: 639px), (min-width: 768px) and (max-width: 929px)" width="560" srcset="./assets/tree-print.svg"><img width="49.4%" src="./assets/tree-print.svg" alt="CodeTree — a visual codebase explorer with a GUI and CLI"></picture></a>
-  <a href="https://github.com/rezamardani01/PetHome"><picture><source media="(max-width: 639px), (min-width: 768px) and (max-width: 929px)" width="560" srcset="./assets/pet-print.svg"><img width="49.4%" src="./assets/pet-print.svg" alt="PetHome — a Django shop with a product catalog, cart and order history"></picture></a>
-</p>
+<a href="https://github.com/rezamardani01/Baleropy"><img align="right" width="84" src="./assets/mark-baleropy.svg" alt="Baleropy"></a>
 
-[Baleropy docs in English and Persian](https://rezamardani01.github.io/baleropy-docs/) · [All repositories ↗](https://github.com/rezamardani01?tab=repositories)
+### [Baleropy](https://github.com/rezamardani01/Baleropy) · Async Python framework
+
+Build bots for Bale with typed message handlers. Baleropy takes care of receiving updates and routing them to the right handler, so you can focus on how your bot responds.
+
+[Documentation in English and Persian](https://rezamardani01.github.io/baleropy-docs/)
+
+<br clear="all">
+
+<a href="https://github.com/rezamardani01/Eternal-Realm-Game"><img align="right" width="84" src="./assets/mark-eternal-realm-game.svg" alt="Eternal Realm"></a>
+
+### [Eternal Realm](https://github.com/rezamardani01/Eternal-Realm-Game) · Multiplayer RPG
+
+A Persian-language RPG that runs inside a Bale group chat. Players choose a fantasy race, take on quests and join guilds with friends. I built the game on top of Baleropy.
+
+<br clear="all">
+
+<a href="https://github.com/rezamardani01/codetree"><img align="right" width="84" src="./assets/mark-codetree.svg" alt="CodeTree"></a>
+
+### [CodeTree](https://github.com/rezamardani01/codetree) · Codebase explorer
+
+See how a repository is organized and where most of its code lives. Explore an animated file tree or use the CLI to compare languages, lines of code and comments across folders.
+
+<br clear="all">
+
+<a href="https://github.com/rezamardani01/PetHome"><img align="right" width="84" src="./assets/mark-pethome.svg" alt="PetHome"></a>
+
+### [PetHome](https://github.com/rezamardani01/PetHome) · Django storefront
+
+A pet supply shop built with Django and Bootstrap. Shoppers can browse the catalog, update their cart, place orders and revisit their purchase history.
+
+<br clear="all">
+
+[All repositories ↗](https://github.com/rezamardani01?tab=repositories)
 
 <details>
 <summary>Animated contribution map</summary>

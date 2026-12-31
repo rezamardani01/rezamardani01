@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96">
+  <title>Baleropy</title>
+  <rect width="96" height="96" rx="23" fill="#083c43"/>
+  <g fill="none" stroke="#62eed0" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M25 25H71Q78 25 78 32V60Q78 67 71 67H46L28 79V67H25Q18 67 18 60V32Q18 25 25 25Z"/><path stroke="white" d="M40 38L32 46L40 54M56 38L64 46L56 54"/>
+  </g>
+</svg>
